@@ -64,8 +64,9 @@ This system helps universities manage how students leave and return to campus in
 
 student-departure-system/
 │
-├── student\_departure\_system.py   # Main Python code
 ├── README.md                     # Documentation
+├── student\_departure\_system.py   # Main Python code
+
 
 ```
 
